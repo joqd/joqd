@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Abolfazl 👋
 
-<!--
-**joqd/joqd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```go
+package main
 
-Here are some ideas to get you started:
+import "fmt"
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+type Developer struct {
+	Name     string
+	Role     string
+	Location string
+	Stack    []string
+	Current  string
+	Contact  string
+}
+
+func (d Developer) String() string {
+	return fmt.Sprintf("%s: %s @ %s", d.Name, d.Role, d.Location)
+}
+
+func main() {
+	dev := Developer{
+		Name:     "Abolfazl",
+		Role:     "Go/Python Developer",
+		Location: "Iran",
+		Stack:    []string{"Go", "Python", "PostgreSQL", "Docker"},
+		Current:  "Working...",
+		Contact:  "rodxa@proton.me",
+	}
+
+	fmt.Println(dev)
+}
+```
+
+[![GitHub](https://img.shields.io/badge/github-<username>-181717?logo=github)](https://github.com/joqd)
