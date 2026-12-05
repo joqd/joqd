@@ -32,4 +32,4 @@ func main() {
 }
 ```
 
-[![GitHub](https://img.shields.io/badge/github-<username>-181717?logo=github)](https://github.com/joqd)
+[![GitHub](https://img.shields.io/badge/github-joqd-181717?logo=github)](https://github.com/joqd)
