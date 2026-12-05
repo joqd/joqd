@@ -21,7 +21,7 @@ func (d Developer) String() string {
 func main() {
 	dev := Developer{
 		Name:     "Abolfazl",
-		Role:     "Go/Python Developer",
+		Role:     "Software Engineer",
 		Location: "Iran",
 		Stack:    []string{"Go", "Python", "PostgreSQL", "Docker"},
 		Current:  "Working...",
